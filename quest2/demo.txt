@@ -1,0 +1,44 @@
+Task (or demo): 
+=== 1. Step limit ===
+Step 1/6, tokens 200/12000
+[tool] search_web {"query":"again"}
+Step 2/6, tokens 400/12000
+[tool] search_web {"query":"again"}
+Step 3/6, tokens 600/12000
+[tool] search_web {"query":"again"}
+Step 4/6, tokens 800/12000
+[tool] search_web {"query":"again"}
+Step 5/6, tokens 1000/12000
+[tool] search_web {"query":"again"}
+Step 6/6, tokens 1200/12000
+[tool] search_web {"query":"again"}
+[STOPPED: step limit of 6 reached]
+
+=== 2. Allowed-tool list ===
+Step 1/6, tokens 200/12000
+[BLOCKED: allowed-tool list] delete_file
+Step 2/6, tokens 300/12000
+I could not delete the file.
+
+=== 3. Cost cap ===
+Step 1/6, tokens 900/2500
+[tool] search_web {"query":"big"}
+Step 2/6, tokens 1800/2500
+[tool] search_web {"query":"big"}
+[STOPPED: cost cap] used 1800 tokens, next call needs about 1114, cap 2500
+
+=== 4. Human approval (type n) ===
+Step 1/6, tokens 200/12000
+[APPROVAL NEEDED]
+Our new feature is live.
+Publish? (y/N): [APPROVED: saved to published.md]
+Step 2/6, tokens 300/12000
+Done.
+
+=== 4. Human approval (type y) ===
+Step 1/6, tokens 200/12000
+[APPROVAL NEEDED]
+Our new feature is live.
+Publish? (y/N): [APPROVED: saved to published.md]
+Step 2/6, tokens 300/12000
+Done.
