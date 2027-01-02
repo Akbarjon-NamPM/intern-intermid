@@ -1,0 +1,11 @@
+case,question,expected,actual,correct,seconds,cost_usd
+1,"Who co-founded Microsoft with Bill Gates?","Allen","Microsoft was co‑founded by Bill Gates and Paul Allen.",1,1.39,0.000127
+2,"What year was Google founded?","1998","Google was founded in 1998.",1,1.73,0.000137
+3,"In which country was IKEA founded?","Sweden","IKEA was founded in Sweden.",1,1.56,0.000129
+4,"Who built the Apple I computer?","Wozniak","The Apple I was designed and hand‑built by Steve Wozniak.",1,1.76,0.000139
+5,"What is the capital of Uzbekistan?","Tashkent","The capital of Uzbekistan is Tashkent.",1,1.66,0.000131
+6,"In which city is Samsung Electronics headquartered?","Suwon","Samsung Electronics is headquartered in Suwon, South Korea.",1,1.65,0.000134
+7,"What year was Amazon founded?","1994","Amazon was founded in 1994.",1,1.61,0.000144
+8,"Which company owns Instagram?","Meta","Meta Platforms, Inc. owns Instagram.",1,1.40,0.000134
+9,"What is Nike's famous slogan?","Just Do It","Nike’s famous slogan is “Just Do It.”",1,1.85,0.000132
+10,"Which company makes the PlayStation?","Sony","PlayStation is produced by Sony Interactive Entertainment, a subsidiary of Sony Group Corporation.",1,2.30,0.000128
